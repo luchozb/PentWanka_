@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<4.1
+python-multipart
+qrcode
+Pillow
